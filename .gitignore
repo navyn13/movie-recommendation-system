@@ -37,8 +37,13 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Model files (if large)
+# Model files (large files)
+model/*.pkl
 *.pkl
+
+# Data files
+data/
+*.csv
 
 # Environment variables
 .env
